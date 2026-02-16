@@ -1,0 +1,74 @@
+html, body {
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    
+    color: white;
+    background-color: black;
+}
+
+.disabled {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.grid {
+    display: grid;
+    grid-template-rows: repeat(20, 1fr);
+    grid-template-columns: repeat(20, 1fr);
+
+    width: 800px;
+    height: 800px;
+
+    margin-bottom: 10px;
+}
+
+.grass {
+    background: url("assets/grass.png") no-repeat center;
+    image-rendering: pixelated;
+    background-size: cover;
+    user-select: none;
+}
+
+.asphalt {
+    background: no-repeat center;
+    image-rendering: pixelated;
+    background-size: cover;
+    user-select: none;
+}
+
+.water {
+    background: url("assets/water.png") no-repeat center;
+    image-rendering: pixelated;
+    background-size: cover;
+    user-select: none;
+}
+
+.controls {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    background-color: #469de5;
+    color: white;
+    border-radius: 5px;
+    height: 30px;
+    border: 0;
+}
+
+input {
+    height: 20px;
+}
+
+select {
+    height: 30px;
+}
+
+img {
+    width: 60px;
+    height: 40px;
+    position: absolute;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}

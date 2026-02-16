@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car map builder</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <div class="grid" id="grid"></div>
+
+    <div class="controls">
+        <button id="new-rnd-btn">New Random map</button>
+        <button id="new-empty-btn">New Empty map</button>
+
+        <div class="nested-controls">
+            <span>Save as:</span>
+            <input id="save-textbox" type="text" placeholder="Enter name here...">
+            <button class="disabled" id="save-btn">Save</button>
+        </div>
+
+        <div class="nested-controls">
+            <span>Load:</span>
+            <select id="load-select"></select>
+            <button id="load-btn">Load</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
